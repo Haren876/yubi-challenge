@@ -1,3 +1,4 @@
+
 # Adversarial Market-Making Agent
 
 ## Overview
@@ -78,3 +79,4 @@ The test suite covers:
 The current implementation uses a simplified market simulator and execution model. Simulated fills do not model exchange queue priority, latency, or realistic order-book matching. The toxicity score is a heuristic rather than a calibrated probability.
 
 Compatibility with an external tournament execution interface has not yet been established and requires its official API or starter-kit specification.
+
