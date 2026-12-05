@@ -3,7 +3,7 @@
 **Candidate Name:** Haren Gamidi  
 **Institution & Roll Identifier:** VIT-AP University | 23BCE7876  
 **GitHub Repository Link:** [https://github.com/Haren876/yubi-challenge]
-**Target Commit Hash:** [Enter Final Commit SHA]
+**Target Commit Hash:** e5c0ff3e1eab01901c5781396b9cfcdb0772e77d
 
 ## 1. Problem Definition
 
