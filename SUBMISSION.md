@@ -3,7 +3,7 @@
 **Candidate Name:** Haren Gamidi  
 **Institution & Roll Identifier:** VIT-AP University | 23BCE7876  
 **GitHub Repository Link:** [https://github.com/Haren876/yubi-challenge]
-**Target Commit Hash:** e5c0ff3e1eab01901c5781396b9cfcdb0772e77d
+**Target Commit Hash:** 2c4a0238332fc3b13c18774c4f7427a849fb5f83
 
 ## 1. Problem Definition
 
@@ -43,11 +43,11 @@ The implementation uses modular Python components:
 
 The toxicity score is:
 
-`score = 0.6 × |imbalance| + 0.4 × min(|momentum| / 0.02, 1)`
+score = 0.6 * abs(imbalance) + 0.4 * min(abs(momentum) / 0.02, 1)
 
 The dynamic spread is:
 
-`spread = base_spread + 2 × volatility + 0.05 × toxicity_score`
+spread = base_spread + 2 * volatility + 0.05 * toxicity_score
 
 The reservation price is adjusted by current inventory to discourage further accumulation of an existing position.
 
@@ -83,6 +83,9 @@ In one six-update strategy comparison:
 The fixed-spread baseline performed better in this particular scenario. This small synthetic experiment does not establish general strategy superiority.
 
 The complete test runner successfully executed 15 test modules in the local Python 3.12 environment.
+
+An additional 10-update synthetic execution demo produced 10 fills, a 100% fill rate, zero rejected fills, final inventory of 0, final P&L of -6.1632, and maximum drawdown of 6.2782. This controlled scenario exercises both execution sides and demonstrates that a high fill rate does not guarantee profitability.
+
 
 ## 7. Trade-Off Analysis & Scalability Limits
 
