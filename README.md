@@ -26,6 +26,7 @@ yubi-challenge/
 ├── SUBMISSION.md
 ├── requirements.txt
 ├── Dockerfile
+├── run_demo.py
 ├── run_all_tests.py
 ├── src/
 │   ├── market_data.py
@@ -38,7 +39,8 @@ yubi-challenge/
 │   ├── execution_engine.py
 │   ├── account.py
 │   ├── backtester.py
-│   └── markout_tracker.py
+│   ├── markout_tracker.py
+│   └── baseline_agent.py
 └── tests/
     └── Automated test modules
 ```
@@ -48,13 +50,29 @@ yubi-challenge/
 - Python 3.12 or compatible Python 3 version.
 - No third-party Python packages are currently required.
 
+
 ## Running the Project
 
-Run all automated test modules from the project root:
+### Run the Market-Making Demo
+
+Execute the agent on a sample market scenario and display its backtesting results:
+
+```bash
+py run_demo.py
+```
+
+The demo reports market updates, fills, rejected fills, fill rate, inventory, cash, P&L, maximum drawdown, and equity curve.
+
+The sample scenario is synthetic and designed to exercise both buy-side and sell-side execution paths. Its results are illustrative, not evidence of real-world profitability.
+
+### Run Automated Tests
+
+Execute all automated test modules:
 
 ```bash
 py run_all_tests.py
 ```
+
 
 ## Testing and Validation
 

@@ -23,15 +23,23 @@ class MarketSimulator:
 
         for i, price in enumerate(prices):
 
+            # Alternate between buyer-initiated and seller-initiated trades
+            if i % 2 == 0:
+                trade_side = "buy"
+                trade_price = price + 0.05
+            else:
+                trade_side = "sell"
+                trade_price = price - 0.05
+
             snapshot = MarketSnapshot(
                 best_bid=price - 0.05,
                 best_ask=price + 0.05,
                 bid_size=55,
                 ask_size=45,
                 timestamp=float(i + 1),
-                last_trade_price=price,
+                last_trade_price=trade_price,
                 last_trade_size=10,
-                last_trade_side="buy"
+                last_trade_side=trade_side
             )
 
             snapshots.append(snapshot)
